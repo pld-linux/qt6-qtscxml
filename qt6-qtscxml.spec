@@ -46,7 +46,7 @@
 %bcond_with	avx				# use AVX instructions (Intel since Sandy Bridge, AMD since Bulldozer)
 %bcond_with	avx2				# use AVX2 instructions (Intel since Haswell)
 # -- build system
-%bcond_without	samurai				# use ninja instead of samurai
+%bcond_with	samurai				# use ninja instead of samurai
 %bcond_with	bootstrap			# bootstrap build
 
 %ifnarch %{ix86} %{x8664} x32 sparc sparcv9 alpha ppc
@@ -93,7 +93,7 @@ Summary:	Qt6 Library
 Summary(pl.UTF-8):	Biblioteka Qt6
 Name:		qt6-qtscxml
 Version:	6.12.1
-Release:	1
+Release:	0.1
 License:	LGPL v3 or GPL v2 or GPL v3 or commercial
 Group:		X11/Libraries
 Source0:	https://download.qt.io/official_releases/qt/6.12/%{version}/submodules/qtscxml-everywhere-src-%{version}.tar.xz
